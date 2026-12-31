@@ -1,0 +1,31 @@
+# secrets and keys: never upload these
+*.pem
+*.key
+.env
+.env.*
+*.token
+
+# data collected from your own devices and network
+history.db
+*.sqlite*
+baselines.json
+processes.json
+*.log
+*.pcap*
+
+# generated or downloaded files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+node_modules/
+*.zip
+*.csv
+
+# editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
