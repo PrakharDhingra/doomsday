@@ -191,7 +191,8 @@ def apply_scan(result):
         is_new = ip not in devices
         d = device(ip)
         ports = {p["port"] for p in node["open_ports"]}
-        d["hostname"] = node["hostname"] or d["hostname"]
+        if ip not in agents:  # an agent's own name keys its saved baseline
+            d["hostname"] = node["hostname"] or d["hostname"]
         if is_new and not first:
             raise_alert(ip, 45, ["new device joined the network"])
         if d["ports"] is not None and ports - d["ports"]:
