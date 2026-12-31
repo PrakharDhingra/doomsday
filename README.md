@@ -25,16 +25,11 @@ Copy cert.pem (never key.pem) to the device, then as admin:
     $env:DOOMSDAY_AGENT_TOKEN="<token printed above>"
     python agent.py --server <server-IP>:8000 --cafile cert.pem
 
-For a screening-round demo, leave `--allow-isolation` and `--allow-stop` disabled.
-The dashboard's simulated flood/theft/rogue buttons do not need those flags.
-Only enable `--allow-isolation` in a disposable, authorized lab VM after testing
-the emergency release path. Avoid `--allow-stop` in a live demo because it can
-terminate real processes. Make a new certificate if the server IP changes.
+
 
 ## Baseline
-The first 150 samples (about 5 minutes) train each device. Browse, stream and
-download normally during that time. Delete baselines.json to retrain.
-Use "false alarm" on the dashboard to teach the model that traffic was normal.
+The first 150 samples (about 5 minutes) train each device. 
+"false alarm" on the dashboard to teach the model that traffic was normal.
 
 ## Isolation
 Blocks all traffic on that device except to the server. Auto-releases after 2 minutes.
