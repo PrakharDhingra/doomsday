@@ -29,3 +29,17 @@ node_modules/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local certificates & keys
+*.pem
+
+# Local databases & runtime state
+*.db
+*.db-journal
+baselines.json
+processes.json
+
