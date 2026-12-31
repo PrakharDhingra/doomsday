@@ -30,6 +30,16 @@ node_modules/
 .DS_Store
 Thumbs.db
 
-git add .
-git commit -m "changes made"
-git push origin main
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local certificates & keys
+*.pem
+
+# Local databases & runtime state
+*.db
+*.db-journal
+baselines.json
+processes.json
+
