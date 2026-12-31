@@ -29,3 +29,7 @@ node_modules/
 .idea/
 .DS_Store
 Thumbs.db
+
+git add .
+git commit -m "changes made"
+git push origin main
